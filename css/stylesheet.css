@@ -1,0 +1,234 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #181a20; 
+    color: #e0e0e0;      
+}
+
+header {
+  position: relative;
+  background: #23262f;
+  padding: 1.5rem 0 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,255,231,0.07);
+}
+
+header h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 2.2rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+nav {
+  background: transparent;
+  padding: 0.5rem 0;
+  text-align: center;
+  box-shadow: none;
+  position: static;
+  top: auto;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav a {
+  color: #00ffe7;
+  text-decoration: none;
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.08rem;
+  letter-spacing: 0.5px;
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #23262f 60%, #2c3e50 100%);
+  box-shadow: 0 2px 8px rgba(0,255,231,0.05);
+  border: 1px solid #23262f;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s, border 0.2s;
+  display: inline-block;
+}
+
+nav a:hover,
+nav a:focus {
+  background: #00ffe7;
+  color: #23262f;
+  box-shadow: 0 4px 16px rgba(0,255,231,0.15);
+  border: 1px solid #00ffe7;
+  outline: none;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 0.7rem 0.2rem;
+    background: #23262f;
+    box-shadow: 0 2px 8px rgba(0,255,231,0.07);
+    border-radius: 0 0 12px 12px;
+  }
+  nav a {
+    font-size: 1.15rem;
+    width: 100%;
+    text-align: left;
+    margin: 0;
+    padding: 1rem 2rem;
+    border-radius: 0;
+    border-left: 3px solid transparent;
+    background: linear-gradient(90deg, #23262f 80%, #2c3e50 100%);
+  }
+  nav a:hover,
+  nav a:focus {
+    background: #00ffe7;
+    color: #23262f;
+    border-left: 3px solid #00ffe7;
+  }
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #23262f; /* Slightly lighter dark for contrast */
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #fff; /* Headings in white for visibility */
+}
+
+footer {
+    background: #23262f;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.focus-slider {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.focus-slide {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+.focus-content {
+  background: rgba(44, 62, 80, 0.7);
+  color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 80%;
+}
+
+.focus-slide:nth-child(1) {
+  animation: focusFade 9s infinite;
+  animation-delay: 0s;
+}
+.focus-slide:nth-child(2) {
+  animation: focusFade 9s infinite;
+  animation-delay: 3s;
+}
+.focus-slide:nth-child(3) {
+  animation: focusFade 9s infinite;
+  animation-delay: 6s;
+}
+
+@keyframes focusFade {
+  0% { opacity: 1; }
+  27% { opacity: 1; }
+  33% { opacity: 0; }
+  94% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 350px;
+  background-image: url('../images/home-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.hero-content {
+  background: rgba(44, 62, 80, 0.7);
+  color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 700px;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #fff; 
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+}
+
+/* Style for "Why Choose Us?" section */
+main h3 {
+  margin-top: 2.5rem;
+  font-size: 1.7rem;
+  color: #00ffe7; /* Accent color for heading */
+  letter-spacing: 1px;
+}
+
+main p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #e0e0e0;
+  margin-bottom: 1.5rem;
+}
+
+/* Style for the link under "Why Choose Us?" */
+main a {
+  display: inline-block;
+  background: #00ffe7;
+  color: #23262f;
+  font-weight: bold;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0,255,231,0.08);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+main a:hover {
+  background: #23262f;
+  color: #00ffe7;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 4px 16px rgba(0,255,231,0.15);
+}
